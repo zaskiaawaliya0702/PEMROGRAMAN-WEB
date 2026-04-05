@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Pertemuan 3</title>
+</head>
+<body>
+    <h2>Pertemuan 3</h2>
+    <form action="coba.html" method="get">
+
+        <div>
+        <label for="Nama">Nama</label>
+        <input type="text" id="Nama" placeholder="Masukkan Nama" name="Nama"/>
+        </div>
+        
+        <div>
+        <label for="Email">Email</label>
+        <input type="email" id="Email" placeholder="Masukkan Email" name="Email"/>
+        </div>
+
+        <div>
+        <label for="Password">Password</label>
+        <input type="password" id="Password" placeholder="Masukkan Password" name="Password" />
+        </div>
+
+        <div>
+            <label for="jenis_kelamin">Jenis kelamin :</label>
+            <div>
+                <input 
+                type="radio"
+                name="jenis_kelamin"
+                id="perempuan"
+                value="perempuan"
+                />
+                <label for="perempuan">Perempuan</label>
+                
+                <input 
+                type="radio"
+                name="jenis_kelamin"
+                id="laki"
+                value="laki"
+                />
+                <label for="laki">Laki-laki</label>
+            </div>
+        </div>
+
+        <div>
+            <label for="keahlian">Keahlian :</label>
+        </div>
+        <div>
+            <input type="checkbox" name="Desain" id="Desain">
+            <label for="Desain">Desain</label>
+        </div>
+        <div>
+            <input type="checkbox" name="Marketing" id="Marketing">
+            <label for="Marketing">Marketing</label>
+        </div>
+         <div>
+            <input type="checkbox" name="Editing" id="Editing">
+            <label for="Editing">Editing</label>
+        </div>
+        <div>
+            <label for="file">Choise file</label>
+            <input type="file" id="file" name="file">
+        </div>
+        <div>
+            <label for="warna">Pilih Warna:</label><br>
+            <input type="color" id="warna" name="warna">
+        </div>
+        <div>
+        <button type="submit">Submit</button>
+        <button disabled="disabled">Disabled</button>
+        <button type="reset">Reset</button>
+        </div>
+
+    </form>
+    <p></p>
+</body>
+</html> 
