@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "roboto";
+}
+
+.bg-blue {
+    background-color: #660611e6;
+    }
+
+.text-purple {
+    color: #f7ecec;
+    }
+
+.bg-green {
+    background-color: rgb(3, 24, 109);
+}
+
+.space {
+    margin: 16px;
+    padding: 12px;
+    border-radius: 12px;
+    border-style: dashed;
+}
